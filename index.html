@@ -449,137 +449,22 @@
             </div>
 
             <!-- desplegables de informacion -->
-            <div class="mt-8 w-full mx-auto space-y-4" style="margin-bottom: 10px;">
-              <!-- Especificaciones Técnicas -->
-              <details open class="group border border-gray-200 rounded-lg overflow-hidden shadow-sm">
-                <summary
-                  class="flex items-center justify-between p-4 bg-gray-50 hover:bg-gray-100 cursor-pointer transition-colors">
-                  <h3 class="font-semibold text-black flex items-center">
-                    <svg class="w-5 h-5 mr-2 text-blue-600 transition-transform group-open:rotate-90" fill="none"
-                      stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
-                    </svg>
-                    Especificaciones Técnicas
-                  </h3>
-                  <span class="text-blue-600 text-xs text-nowrap font-medium">Ver detalles</span>
-                </summary>
-                <div class="p-4 bg-white grid grid-cols-1 md:grid-cols-2 gap-4">
-                  <div class="flex items-start">
-                    <div class="flex-shrink-0 h-5 w-5 text-blue-500 mt-0.5">
-                      <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+            <div id="product-content">
+              <div class="mt-8 w-full mx-auto space-y-4" style="margin-bottom: 10px;">
+                <!-- Especificaciones Técnicas -->
+                <details open class="group border border-gray-200 rounded-lg overflow-hidden shadow-sm">
+                  <summary
+                    class="flex items-center justify-between p-4 bg-gray-50 hover:bg-gray-100 cursor-pointer transition-colors">
+                    <h3 class="font-semibold text-black flex items-center">
+                      <svg class="w-5 h-5 mr-2 text-blue-600 transition-transform group-open:rotate-90" fill="none"
+                        stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
                       </svg>
-                    </div>
-                    <div class="ml-2">
-                      <p class="text-gray-700">
-                        <span class="font-medium">Voltage:</span>
-                        300VAC or VDC
-                      </p>
-                    </div>
-                  </div>
-                  <div class="flex items-start">
-                    <div class="flex-shrink-0 h-5 w-5 text-blue-500 mt-0.5">
-                      <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
-                      </svg>
-                    </div>
-                    <div class="ml-2">
-                      <p class="text-gray-700">
-                        <span class="font-medium">Velocidad Nominal de Propagación: </span>70%
-                      </p>
-                    </div>
-                  </div>
-                  <div class="flex items-start">
-                    <div class="flex-shrink-0 h-5 w-5 text-blue-500 mt-0.5">
-                      <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
-                      </svg>
-                    </div>
-                    <div class="ml-2">
-                      <p class="text-gray-700">
-                        <span class="font-medium">Temperatura de Operación:</span> -20° C - 60° C
-                      </p>
-                    </div>
-                  </div>
-                  <div class="flex items-start">
-                    <div class="flex-shrink-0 h-5 w-5 text-blue-500 mt-0.5">
-                      <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
-                      </svg>
-                    </div>
-                    <div class="ml-2">
-                      <p class="text-gray-700">
-                        <span class="font-medium">Temperatura de Almacenamiento:</span> -20° C - 80° C
-                      </p>
-                    </div>
-                  </div>
-                  <!-- Más especificaciones... -->
-                </div>
-              </details>
-
-
-              <!-- Descripción -->
-              <details class="group border border-gray-200 rounded-lg overflow-hidden shadow-sm">
-                <summary
-                  class="flex items-center justify-between p-4 bg-gray-50 hover:bg-gray-100 cursor-pointer transition-colors">
-                  <h3 class="font-semibold text-black flex items-center">
-                    <svg class="w-5 h-5 mr-2 text-blue-600 transition-transform group-open:rotate-90" fill="none"
-                      stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
-                    </svg>
-                    Descripción
-                  </h3>
-                  <span class="text-blue-600 text-xs text-nowrap font-medium">Ver detalles</span>
-                </summary>
-                <div class="p-4 bg-white grid grid-cols-1 md:grid-cols-1 gap-4">
-                  <div class="flex items-start">
-                    <div class="flex-shrink-0 h-5 w-5 text-blue-500 mt-0.5">
-                      <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
-                      </svg>
-                    </div>
-                    <div class="ml-2">
-                      <p class="text-gray-700">
-                        <span class="font-medium">Certificaciones:</span>
-                        Los cables AMP NETCONNECT Categoría 6 exceden los requerimientos de las normas TIA/EIA-568-B.2-1
-                        e ISO/IEC 11801 Clase E.
-
-                        Además, cumplen con todos los requisitos de rendimiento para aplicaciones actuales y futuras,
-                        tales como Gigabit Ethernet (1000BASE-TX), 10/100BASE-TX, Token Ring, ATM 155 Mbps, 100 Mbps
-                        TP-PMD, Video ISDN, así como aplicaciones de voz analógica, voz digital y VoIP (Voz sobre
-                        Protocolo de Internet).
-
-                        Los cables UTP Categoría 6 AMP NETCONNECT están disponibles con clasificación CMR en colores
-                        estándar, incluyendo blanco, gris y azul. Se suministran en presentación Reel-in-Box de 1000
-                        pies (1000 ft), libres de empalmes longitudinales.
-
-                        El rendimiento del cable debe verificarse de manera independiente y caracterizarse hasta 600
-                        MHz. El cable se suministra en un sistema Reel-in-Box. La verificación independiente del
-                        cumplimiento de los requisitos de inflamabilidad debe realizarse conforme al Artículo 800 del
-                        NEC y NFPA 70, con clasificación CMR, de acuerdo con las normas ANSI/UL 1666 e IEC 60332-1
-                        (anteriormente IEC 332-1).
-
-                        El cable horizontal deberá ser AMP NETCONNECT, número de parte X-1427200-X.
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </details>
-              <!-- Materiales -->
-              <details class="group border border-gray-200 rounded-lg overflow-hidden shadow-sm">
-                <summary
-                  class="flex items-center justify-between p-4 bg-gray-50 hover:bg-gray-100 cursor-pointer transition-colors">
-                  <h3 class="font-semibold text-black flex items-center">
-                    <svg class="w-5 h-5 mr-2 text-blue-600 transition-transform group-open:rotate-90" fill="none"
-                      stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
-                    </svg>
-                    Materiales
-                  </h3>
-                  <span class="text-blue-600 text-xs text-nowrap font-medium">Ver detalles</span>
-                </summary>
-                <div class="p-4 bg-white">
-                  <div class="space-y-3">
+                      Especificaciones Técnicas
+                    </h3>
+                    <span class="text-blue-600 text-xs text-nowrap font-medium">Ver detalles</span>
+                  </summary>
+                  <div class="p-4 bg-white grid grid-cols-1 md:grid-cols-2 gap-4">
                     <div class="flex items-start">
                       <div class="flex-shrink-0 h-5 w-5 text-blue-500 mt-0.5">
                         <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -589,8 +474,8 @@
                       </div>
                       <div class="ml-2">
                         <p class="text-gray-700">
-                          <span class="font-medium">Conductores:</span>
-                          23 AWG, conductor de cobre sólido (Ø 0,574 mm nominal).
+                          <span class="font-medium">Voltage:</span>
+                          300VAC or VDC
                         </p>
                       </div>
                     </div>
@@ -603,13 +488,10 @@
                       </div>
                       <div class="ml-2">
                         <p class="text-gray-700">
-                          <span class="font-medium">Aislamiento:</span>
-                          0,0097 pulgadas (Ø 0,042 pulgadas nominal), polietileno.
+                          <span class="font-medium">Velocidad Nominal de Propagación: </span>70%
                         </p>
                       </div>
                     </div>
-                    <!-- Más materiales... -->
-
                     <div class="flex items-start">
                       <div class="flex-shrink-0 h-5 w-5 text-blue-500 mt-0.5">
                         <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -619,56 +501,198 @@
                       </div>
                       <div class="ml-2">
                         <p class="text-gray-700">
-                          <span class="font-medium">Jacket:</span>
-                          0,025 pulgadas nominal (Ø 0,230 pulgadas nominal), PVC.
+                          <span class="font-medium">Temperatura de Operación:</span> -20° C - 60° C
+                        </p>
+                      </div>
+                    </div>
+                    <div class="flex items-start">
+                      <div class="flex-shrink-0 h-5 w-5 text-blue-500 mt-0.5">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7">
+                          </path>
+                        </svg>
+                      </div>
+                      <div class="ml-2">
+                        <p class="text-gray-700">
+                          <span class="font-medium">Temperatura de Almacenamiento:</span> -20° C - 80° C
+                        </p>
+                      </div>
+                    </div>
+                    <!-- Más especificaciones... -->
+                  </div>
+                </details>
+
+
+                <!-- Descripción -->
+                <details class="group border border-gray-200 rounded-lg overflow-hidden shadow-sm">
+                  <summary
+                    class="flex items-center justify-between p-4 bg-gray-50 hover:bg-gray-100 cursor-pointer transition-colors">
+                    <h3 class="font-semibold text-black flex items-center">
+                      <svg class="w-5 h-5 mr-2 text-blue-600 transition-transform group-open:rotate-90" fill="none"
+                        stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                      </svg>
+                      Descripción
+                    </h3>
+                    <span class="text-blue-600 text-xs text-nowrap font-medium">Ver detalles</span>
+                  </summary>
+                  <div class="p-4 bg-white grid grid-cols-1 md:grid-cols-1 gap-4">
+                    <div class="flex items-start">
+                      <div class="flex-shrink-0 h-5 w-5 text-blue-500 mt-0.5">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7">
+                          </path>
+                        </svg>
+                      </div>
+                      <div class="ml-2">
+                        <p class="text-gray-700">
+                          <span class="font-medium"></span>
+                          Los cables AMP NETCONNECT Categoría 6 exceden los requerimientos de las normas
+                          TIA/EIA-568-B.2-1
+                          e ISO/IEC 11801 Clase E.
+
+                          Además, cumplen con todos los requisitos de rendimiento para aplicaciones actuales y futuras,
+                          tales como Gigabit Ethernet (1000BASE-TX), 10/100BASE-TX, Token Ring, ATM 155 Mbps, 100 Mbps
+                          TP-PMD, Video ISDN, así como aplicaciones de voz analógica, voz digital y VoIP (Voz sobre
+                          Protocolo de Internet).
+
+                          Los cables UTP Categoría 6 AMP NETCONNECT están disponibles con clasificación CMR en colores
+                          estándar, incluyendo blanco, gris y azul. Se suministran en presentación Reel-in-Box de 1000
+                          pies (1000 ft), libres de empalmes longitudinales.
+
+                          El rendimiento del cable debe verificarse de manera independiente y caracterizarse hasta 600
+                          MHz. El cable se suministra en un sistema Reel-in-Box. La verificación independiente del
+                          cumplimiento de los requisitos de inflamabilidad debe realizarse conforme al Artículo 800 del
+                          NEC y NFPA 70, con clasificación CMR, de acuerdo con las normas ANSI/UL 1666 e IEC 60332-1
+                          (anteriormente IEC 332-1).
+
+                          El cable horizontal deberá ser AMP NETCONNECT, número de parte X-1427200-X.
                         </p>
                       </div>
                     </div>
                   </div>
-                </div>
-              </details>
-
-              <!-- Certificaciones -->
-              <details class="group border border-gray-200 rounded-lg overflow-hidden shadow-sm">
-                <summary
-                  class="flex items-center justify-between p-4 bg-gray-50 hover:bg-gray-100 cursor-pointer transition-colors">
-                  <h3 class="font-semibold text-black flex items-center">
-                    <svg class="w-5 h-5 mr-2 text-blue-600 transition-transform group-open:rotate-90" fill="none"
-                      stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
-                    </svg>
-                    Certificaciones
-                  </h3>
-                  <span class="text-blue-600 text-xs text-nowrap font-medium">Ver detalles</span>
-                </summary>
-                <div class="p-4 bg-white">
-                  <div class="flex items-start">
-                    <div class="flex-shrink-0 h-5 w-5 text-blue-500 mt-0.5">
-                      <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                </details>
+                <!-- Materiales -->
+                <details class="group border border-gray-200 rounded-lg overflow-hidden shadow-sm">
+                  <summary
+                    class="flex items-center justify-between p-4 bg-gray-50 hover:bg-gray-100 cursor-pointer transition-colors">
+                    <h3 class="font-semibold text-black flex items-center">
+                      <svg class="w-5 h-5 mr-2 text-blue-600 transition-transform group-open:rotate-90" fill="none"
+                        stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
                       </svg>
-                    </div>
-                    <div class="ml-2">
-                      <p class="text-gray-700">
-                        Safety: UL LISTED for safety to: CMR - (UL 1666, IEC 332-1)UL File no. E138034. </p>
+                      Materiales
+                    </h3>
+                    <span class="text-blue-600 text-xs text-nowrap font-medium">Ver detalles</span>
+                  </summary>
+                  <div class="p-4 bg-white">
+                    <div class="space-y-3">
+                      <div class="flex items-start">
+                        <div class="flex-shrink-0 h-5 w-5 text-blue-500 mt-0.5">
+                          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7">
+                            </path>
+                          </svg>
+                        </div>
+                        <div class="ml-2">
+                          <p class="text-gray-700">
+                            <span class="font-medium">Conductores:</span>
+                            23 AWG, conductor de cobre sólido (Ø 0,574 mm nominal).
+                          </p>
+                        </div>
+                      </div>
+                      <div class="flex items-start">
+                        <div class="flex-shrink-0 h-5 w-5 text-blue-500 mt-0.5">
+                          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7">
+                            </path>
+                          </svg>
+                        </div>
+                        <div class="ml-2">
+                          <p class="text-gray-700">
+                            <span class="font-medium">Aislamiento:</span>
+                            0,0097 pulgadas (Ø 0,042 pulgadas nominal), polietileno.
+                          </p>
+                        </div>
+                      </div>
+                      <!-- Más materiales... -->
+
+                      <div class="flex items-start">
+                        <div class="flex-shrink-0 h-5 w-5 text-blue-500 mt-0.5">
+                          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7">
+                            </path>
+                          </svg>
+                        </div>
+                        <div class="ml-2">
+                          <p class="text-gray-700">
+                            <span class="font-medium">Jacket:</span>
+                            0,025 pulgadas nominal (Ø 0,230 pulgadas nominal), PVC.
+                          </p>
+                        </div>
+                      </div>
                     </div>
                   </div>
-                  <div class="flex items-start">
-                    <div class="flex-shrink-0 h-5 w-5 text-blue-500 mt-0.5">
-                      <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                </details>
+
+                <!-- Certificaciones -->
+                <details class="group border border-gray-200 rounded-lg overflow-hidden shadow-sm">
+                  <summary
+                    class="flex items-center justify-between p-4 bg-gray-50 hover:bg-gray-100 cursor-pointer transition-colors">
+                    <h3 class="font-semibold text-black flex items-center">
+                      <svg class="w-5 h-5 mr-2 text-blue-600 transition-transform group-open:rotate-90" fill="none"
+                        stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
                       </svg>
+                      Certificaciones
+                    </h3>
+                    <span class="text-blue-600 text-xs text-nowrap font-medium">Ver detalles</span>
+                  </summary>
+                  <div class="p-4 bg-white">
+                    <div class="flex items-start">
+                      <div class="flex-shrink-0 h-5 w-5 text-blue-500 mt-0.5">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7">
+                          </path>
+                        </svg>
+                      </div>
+                      <div class="ml-2">
+                        <p class="text-gray-700">
+                          Safety: UL LISTED for safety to: CMR - (UL 1666, IEC 332-1)UL File no. E138034. </p>
+                      </div>
                     </div>
-                    <div class="ml-2">
-                      <p class="text-gray-700">
-                        Performance: ETL Verified to: TIA/EIA-568-B.2-1 “Performance Specifications for 4-Pair 100 Ohm
-                        Category 6 Cabling”. </p>
+                    <div class="flex items-start">
+                      <div class="flex-shrink-0 h-5 w-5 text-blue-500 mt-0.5">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7">
+                          </path>
+                        </svg>
+                      </div>
+                      <div class="ml-2">
+                        <p class="text-gray-700">
+                          Performance: ETL Verified to: TIA/EIA-568-B.2-1 “Performance Specifications for 4-Pair 100 Ohm
+                          Category 6 Cabling”. </p>
+                      </div>
                     </div>
                   </div>
-                </div>
-              </details>
+                </details>
 
-              
+
+              </div>
+            </div>
+
+            <div id="images-content" class="hidden">
+              <h2 class="text-2xl font-bold mb-6">
+                Galería del producto
+              </h2>
+
+              <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+                <img src="images/image1.jpg" class="rounded-lg shadow hover:scale-105 transition cursor-pointer">
+                <img src="images/image1.jpg" class="rounded-lg shadow hover:scale-105 transition cursor-pointer">
+                <img src="images/image1.jpg" class="rounded-lg shadow hover:scale-105 transition cursor-pointer">
+                <img src="images/image1.jpg" class="rounded-lg shadow hover:scale-105 transition cursor-pointer">
+              </div>
+
             </div>
           </div>
 
